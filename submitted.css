@@ -1,0 +1,15 @@
+#largeModal .modal-header {
+    background: linear-gradient(to right, #6a11cd, #2575fc);
+    color: #fff;
+}
+#largeModal .btn-primary, #largeModal .btn-secondary {
+    background: linear-gradient(to right, #6a11cd, #2575fc);
+    border: none;
+}
+#largeModal .btn-primary:hover, #largeModal .btn-secondary:hover {
+    background: linear-gradient(to right, #2575fc, #6a11cd);
+}
+.container.mt-7{
+    margin-top: 7rem;
+    padding: 15rem;
+}

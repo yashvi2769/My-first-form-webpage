@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Submitted Successfully</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <link rel="stylesheet" href="submitted.css">
+</head>
+<body>
+  <div class="container mt-7 text-center">
+    <button class="btn btn-primary" data-toggle="modal" data-target="#largeModal">
+      Click here to check status of your Registration Form
+    </button>
+  </div>
+
+  <!-- Modal -->
+  <div class="modal fade custom-fade" id="largeModal" tabindex="-1" role="dialog" aria-labelledby="largeModalLabel" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content animate-modal">
+        <div class="modal-header">
+          <h4 class="modal-title" id="largeModalLabel"><i class="fas fa-expand mr-2"></i>Status Checked</h4>
+          <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="modal-body">
+          <p><strong>Your registration form has been submitted successfully!</strong> Just enter your email id. Within two working days an email will be sent to you regarding whether you are hired or not.</p>
+          <form>
+            <div class="form-group">
+              <label for="emailInput">Email address</label>
+              <input type="email" class="form-control" id="emailInput" placeholder="Enter email" required>
+              <div class="invalid-feedback">Please enter a email with an @.</div>
+            </div>
+            <div class="form-group">
+              <label for="messageInput">Message</label>
+              <textarea class="form-control" id="messageInput" rows="3" placeholder="Type your message"></textarea>
+            </div>
+          </form>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-dismiss="modal"><i class="fas fa-times"></i> Close</button>
+          <button type="button" class="btn btn-primary"><i class="fas fa-paper-plane"></i> Submit</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/popper.js@1.12.9/dist/umd/popper.min.js"></script>
+  <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+  <script src="submitted.js"></script>
+</body>
+</html>

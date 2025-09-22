@@ -1,0 +1,24 @@
+.container.mt-6{
+    margin-top: 6rem;
+    margin-bottom: 0rem;
+    margin-left: 13rem;
+    margin-right: 0rem;
+    border: 0.5px solid #ffffff;
+    border-radius: 0.5rem;
+    padding: 2rem;
+    background-color: #ffffff;
+    align-content: center;
+}
+body{
+    background: linear-gradient(to right, #cd87ca, #cd739a);
+}
+.btn.btn-primary {
+    background-color: #dc88d9;
+    border-color: #b952b5;
+    padding: 0.5rem 1rem;
+}
+.btn.btn-secondary {
+    background-color: #b54b79;
+    border-color: #b54b79;
+    padding: 0.5rem 1rem;
+}
